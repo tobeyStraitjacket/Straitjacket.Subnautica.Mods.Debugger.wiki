@@ -1,5 +1,6 @@
 # Straitjacket Subnautica Debugger Wiki
 **This wiki will assume you are already familiar with C#, setting up a class library project and the basics of Subnautica modding via QModManager and Harmony.**
+
 In other words, I won't be giving you a tutorial on how to mod Subnautica here. You should already be capable of building a mod before you attempt to work this utility.
 
 ## Getting Started
